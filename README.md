@@ -25,8 +25,6 @@ A Machine Learning project that classifies email messages as **Spam** or **Ham (
 Email-Spam-Detection/
 │── dataset/
 │── templates/
-│── notebook/
-│── screenshots/
 │── app.py
 │── train_model.py
 │── spam_detection.py
