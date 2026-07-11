@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Spam Detection</title>
+</head>
+<body>
+
+    <h1>Email Spam Detection</h1>
+
+    <form action="/predict" method="POST">
+
+        <textarea name="email" rows="8" cols="60" placeholder="Enter Email Here"></textarea>
+
+        <br><br>
+
+        <button type="submit">Check</button>
+
+    </form>
+
+    {% if prediction %}
+
+    <h2>{{ prediction }}</h2>
+
+    {% endif %}
+
+</body>
+</html>
